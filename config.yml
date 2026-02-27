@@ -1,0 +1,57 @@
+# =====================================
+# Federated Settings
+# =====================================
+
+num_rounds: 3
+
+federated:
+  num_clients: 4
+  server_address: "0.0.0.0:8080"
+
+# =====================================
+# Feature Aggregation
+# =====================================
+
+feature_dim: 128
+aggregation: "feature"
+
+# =====================================
+# Dataset
+# =====================================
+
+data:
+  dataset: "mimic_cxr"
+  data_dir: "./data"
+  max_seq_len: 256
+
+# =====================================
+# Model
+# =====================================
+
+model:
+  image_encoder: "small_cnn"
+  text_encoder: "small_text"
+  fusion_model: "transformer"
+  transformer_layers: 2
+  transformer_heads: 4
+  fusion_hidden: 256
+  num_classes: 10
+
+# =====================================
+# Optimization
+# =====================================
+
+learning_rate: 0.001
+
+training:
+  batch_size: 16
+
+# =====================================
+# Runtime
+# =====================================
+
+client_device: "cpu"
+server_device: "cuda"
+
+benchmark:
+  enabled: true

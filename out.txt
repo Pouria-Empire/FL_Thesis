@@ -1,0 +1,6 @@
+Client 2 running on cuda
+Client 2 modality: text
+Running client benchmark...
+Client 2 running on cuda
+Client 2 modality: text
+Running client benchmark...
